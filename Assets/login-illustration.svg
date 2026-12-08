@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1120" viewBox="0 0 800 1120" role="img" aria-label="Isometric sari-sari store inventory illustration">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="0.42" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#FDF8F2"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#7C2D12" flood-opacity="0.18"/>
+    </filter>
+    <filter id="tinyShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#7C2D12" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="panelClip">
+      <rect x="0" y="0" width="800" height="1120" rx="40"/>
+    </clipPath>
+    <clipPath id="awningClip">
+      <polygon points="210,505 400,580 400,628 210,553"/>
+    </clipPath>
+    <clipPath id="counterClip">
+      <polygon points="438,618 552,574 552,666 438,710"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <!-- layer:base:start -->
+    <rect x="0" y="0" width="800" height="1120" fill="url(#panel)"/>
+
+    <!-- soft background geometry -->
+    <circle cx="690" cy="160" r="170" fill="#FFFFFF" opacity="0.10"/>
+    <circle cx="110" cy="250" r="104" fill="none" stroke="#FFFFFF" stroke-width="18" opacity="0.13"/>
+    <circle cx="745" cy="470" r="48" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="90" cy="520" r="22" fill="#FFFFFF" opacity="0.18"/>
+    <rect x="34" y="770" width="170" height="170" rx="38" fill="#FFFFFF" opacity="0.08" transform="rotate(-18 119 855)"/>
+    <rect x="620" y="700" width="150" height="150" rx="32" fill="#FFFFFF" opacity="0.07" transform="rotate(16 695 775)"/>
+    <path d="M690 930c40-58 96-64 96-64s-8 62-58 82c-24 10-38-18-38-18z" fill="#FFFFFF" opacity="0.10"/>
+    <circle cx="400" cy="480" r="260" fill="url(#glow)"/>
+
+    <!-- floating leaf shapes -->
+    <g opacity="0.55">
+      <path d="M118 390c-30-28-24-66-24-66s40 4 58 34c12 20-8 44-34 32z" fill="#FDBA74"/>
+      <path d="M138 370c-18-18-22-38-22-38s24 8 32 22c6 12-2 22-10 16z" fill="#C2410C" opacity="0.45"/>
+      <path d="M690 585c34-24 70-12 70-12s-14 38-46 48c-22 7-40-24-24-36z" fill="#FFF7ED" opacity="0.55"/>
+    </g>
+
+    <!-- ground shadow -->
+    <ellipse cx="400" cy="824" rx="258" ry="42" fill="#7C2D12" opacity="0.14"/>
+    <ellipse cx="400" cy="816" rx="196" ry="26" fill="#7C2D12" opacity="0.10"/>
+
+    <!-- store base step -->
+    <polygon points="196,714 400,798 604,714 604,742 400,826 196,742" fill="#92400E"/>
+    <polygon points="196,714 400,798 400,826 196,742" fill="#7C2D12" opacity="0.55"/>
+
+    <!-- store body -->
+    <polygon points="210,505 400,580 400,790 210,715" fill="#FFF7ED" stroke="#E7C9A9" stroke-width="2"/>
+    <polygon points="400,580 590,505 590,715 400,790" fill="#FDBA74" stroke="#E7C9A9" stroke-width="2"/>
+
+    <!-- roof -->
+    <polygon points="400,424 602,504 400,584 198,504" fill="url(#roof)"/>
+    <polygon points="400,424 602,504 400,584" fill="#C2410C" opacity="0.35"/>
+    <polygon points="400,440 568,506 400,572 232,506" fill="#EA580C" opacity="0.55"/>
+    <path d="M232 506 400 572 568 506" fill="none" stroke="#FFF7ED" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <path d="M400 424v160" stroke="#7C2D12" stroke-width="2" opacity="0.25"/>
+
+    <!-- awning on the left face -->
+    <polygon points="210,505 400,580 400,628 210,553" fill="#FFF7ED"/>
+    <g clip-path="url(#awningClip)">
+      <polygon points="210,505 248,521 248,570 210,553" fill="#C2410C"/>
+      <polygon points="286,537 324,552 324,602 286,586" fill="#C2410C"/>
+      <polygon points="362,567 400,582 400,632 362,616" fill="#C2410C"/>
+      <polygon points="248,521 286,537 286,586 248,570" fill="#FFF7ED"/>
+      <polygon points="324,552 362,567 362,616 324,602" fill="#FFF7ED"/>
+    </g>
+    <path d="M210 505 400 580 400 628 210 553z" fill="none" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#FFF7ED" stroke="#9A3412" stroke-width="2">
+      <circle cx="218" cy="558" r="9"/>
+      <circle cx="236" cy="566" r="9"/>
+      <circle cx="254" cy="574" r="9"/>
+      <circle cx="272" cy="582" r="9"/>
+      <circle cx="290" cy="590" r="9"/>
+      <circle cx="308" cy="598" r="9"/>
+      <circle cx="326" cy="606" r="9"/>
+      <circle cx="344" cy="614" r="9"/>
+      <circle cx="362" cy="622" r="9"/>
+      <circle cx="380" cy="630" r="9"/>
+    </g>
+
+    <!-- door on the left face -->
+    <polygon points="246,606 330,642 330,748 246,712" fill="#FED7AA" stroke="#9A3412" stroke-width="3"/>
+    <polygon points="258,620 318,645 318,733 258,708" fill="#FFF7ED" stroke="#E7C9A9" stroke-width="2"/>
+    <circle cx="307" cy="690" r="5" fill="#C2410C"/>
+    <path d="M258 682h60" stroke="#E7C9A9" stroke-width="2"/>
+
+    <!-- shop sign with the TindaTrack check -->
+    <g filter="url(#tinyShadow)">
+      <polygon points="430,558 566,506 566,552 430,604" fill="#FFF7ED" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M458 566l14 12 27-29" fill="none" stroke="#C2410C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M510 555h34" stroke="#C2410C" stroke-width="8" stroke-linecap="round"/>
+      <path d="M510 574h24" stroke="#EA580C" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- counter opening with shelves -->
+    <polygon points="438,618 552,574 552,666 438,710" fill="#7C2D12"/>
+    <g clip-path="url(#counterClip)">
+      <polygon points="438,618 552,574 552,666 438,710" fill="#7C2D12"/>
+      <rect x="438" y="640" width="120" height="6" fill="#FFF7ED" opacity="0.85"/>
+      <rect x="438" y="674" width="120" height="6" fill="#FFF7ED" opacity="0.85"/>
+      <!-- tiny bottles on the counter shelves -->
+      <g fill="#FB923C">
+        <rect x="456" y="612" width="13" height="28" rx="5"/>
+        <rect x="476" y="604" width="13" height="36" rx="5"/>
+        <rect x="496" y="614" width="13" height="26" rx="5"/>
+        <rect x="516" y="606" width="13" height="34" rx="5"/>
+      </g>
+      <g fill="#FFF7ED" opacity="0.85">
+        <rect x="456" y="624" width="13" height="7"/>
+        <rect x="476" y="616" width="13" height="7"/>
+        <rect x="496" y="626" width="13" height="7"/>
+        <rect x="516" y="618" width="13" height="7"/>
+      </g>
+      <g fill="#FDBA74">
+        <rect x="456" y="654" width="16" height="20" rx="3"/>
+        <rect x="480" y="650" width="16" height="24" rx="3"/>
+        <rect x="504" y="656" width="16" height="18" rx="3"/>
+      </g>
+      <g fill="#C2410C">
+        <rect x="460" y="658" width="8" height="6" rx="1"/>
+        <rect x="484" y="654" width="8" height="6" rx="1"/>
+        <rect x="508" y="660" width="8" height="6" rx="1"/>
+      </g>
+    </g>
+    <polygon points="438,618 552,574 552,666 438,710" fill="none" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="430,710 560,660 560,682 430,732" fill="#92400E"/>
+    <polygon points="430,710 560,660 560,668 430,718" fill="#FFF7ED" opacity="0.65"/>
+
+    <!-- left shelf unit -->
+    <g filter="url(#tinyShadow)">
+      <polygon points="84,628 178,668 178,804 84,764" fill="#FFF7ED" stroke="#9A3412" stroke-width="3"/>
+      <polygon points="84,628 178,668 178,684 84,644" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+      <path d="M84 700h94M84 742h94" stroke="#E7C9A9" stroke-width="5"/>
+      <!-- bottles on left shelves -->
+      <g>
+        <rect x="104" y="650" width="16" height="42" rx="7" fill="#FB923C" stroke="#9A3412" stroke-width="2"/>
+        <rect x="108" y="642" width="8" height="10" rx="3" fill="#C2410C"/>
+        <rect x="104" y="664" width="16" height="12" fill="#FFF7ED"/>
+        <rect x="132" y="658" width="16" height="34" rx="7" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+        <rect x="136" y="650" width="8" height="10" rx="3" fill="#C2410C"/>
+        <rect x="132" y="670" width="16" height="10" fill="#FB923C"/>
+        <rect x="154" y="668" width="14" height="24" rx="6" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+        <rect x="157" y="661" width="8" height="9" rx="3" fill="#C2410C"/>
+      </g>
+      <g>
+        <rect x="104" y="710" width="18" height="32" rx="4" fill="#FED7AA" stroke="#9A3412" stroke-width="2"/>
+        <rect x="108" y="716" width="10" height="8" fill="#C2410C"/>
+        <rect x="132" y="704" width="16" height="38" rx="7" fill="#FB923C" stroke="#9A3412" stroke-width="2"/>
+        <rect x="136" y="696" width="8" height="10" rx="3" fill="#C2410C"/>
+        <rect x="132" y="720" width="16" height="10" fill="#FFF7ED"/>
+      </g>
+    </g>
+
+    <!-- right shelf unit -->
+    <g filter="url(#tinyShadow)">
+      <polygon points="622,628 716,668 716,804 622,764" fill="#FFF7ED" stroke="#9A3412" stroke-width="3"/>
+      <polygon points="622,628 716,668 716,684 622,644" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+      <path d="M622 700h94M622 742h94" stroke="#E7C9A9" stroke-width="5"/>
+      <!-- sachets on right shelves -->
+      <g>
+        <rect x="640" y="650" width="20" height="36" rx="4" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+        <path d="M646 650h8v-6h-8z" fill="#C2410C"/>
+        <rect x="640" y="664" width="20" height="7" fill="#FFF7ED"/>
+        <rect x="668" y="656" width="20" height="30" rx="4" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+        <path d="M674 656h8v-6h-8z" fill="#C2410C"/>
+        <rect x="668" y="670" width="20" height="7" fill="#FB923C"/>
+        <rect x="694" y="662" width="14" height="24" rx="3" fill="#FB923C" stroke="#9A3412" stroke-width="2"/>
+        <rect x="694" y="670" width="14" height="6" fill="#FFF7ED"/>
+      </g>
+      <g>
+        <rect x="640" y="710" width="22" height="34" rx="4" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+        <rect x="640" y="722" width="22" height="8" fill="#C2410C"/>
+        <rect x="670" y="704" width="20" height="40" rx="4" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+        <rect x="670" y="718" width="20" height="8" fill="#FFF7ED"/>
+      </g>
+    </g>
+
+    <!-- stacked product boxes, left -->
+    <g filter="url(#tinyShadow)">
+      <polygon points="44,778 118,810 78,838 4,806" fill="#FB923C"/>
+      <polygon points="4,806 78,838 78,900 4,868" fill="#C2410C"/>
+      <polygon points="78,838 118,810 118,872 78,900" fill="#EA580C"/>
+      <polygon points="34,792 92,816 68,830 10,806" fill="#FFF7ED" opacity="0.85"/>
+      <path d="M61 820v80" stroke="#FED7AA" stroke-width="8" opacity="0.55"/>
+
+      <polygon points="126,728 192,756 158,780 92,752" fill="#FED7AA"/>
+      <polygon points="92,752 158,780 158,834 92,806" fill="#EA580C"/>
+      <polygon points="158,780 192,756 192,810 158,834" fill="#C2410C"/>
+      <path d="M125 766v68" stroke="#FFF7ED" stroke-width="7" opacity="0.6"/>
+      <polygon points="146,742 176,755 160,766 130,753" fill="#FFF7ED" opacity="0.75"/>
+    </g>
+
+    <!-- stacked product boxes, right -->
+    <g filter="url(#tinyShadow)">
+      <polygon points="682,778 756,810 716,838 642,806" fill="#FDBA74"/>
+      <polygon points="642,806 716,838 716,900 642,868" fill="#C2410C"/>
+      <polygon points="716,838 756,810 756,872 716,900" fill="#EA580C"/>
+      <polygon points="672,792 730,816 706,830 648,806" fill="#FFF7ED" opacity="0.85"/>
+      <path d="M699 820v80" stroke="#FED7AA" stroke-width="8" opacity="0.55"/>
+
+      <polygon points="608,728 674,756 640,780 574,752" fill="#FB923C"/>
+      <polygon points="574,752 640,780 640,834 574,806" fill="#EA580C"/>
+      <polygon points="640,780 674,756 674,810 640,834" fill="#C2410C"/>
+      <path d="M607 766v68" stroke="#FFF7ED" stroke-width="7" opacity="0.6"/>
+    </g>
+
+    <!-- plant -->
+    <g filter="url(#tinyShadow)">
+      <path d="M682 760c-18-34-6-64-6-64s28 16 34 48c4 20-18 34-28 16z" fill="#C2410C"/>
+      <path d="M704 752c18-30 46-32 46-32s-4 32-28 48c-16 10-28-4-18-16z" fill="#EA580C"/>
+      <path d="M672 760c-30-8-42-30-42-30s28-8 46 8c14 12 8 26-4 22z" fill="#FB923C"/>
+      <path d="M700 756c-2-30 8-52 8-52" stroke="#7C2D12" stroke-width="4" fill="none"/>
+      <path d="M684 752c-6-22-18-34-18-34" stroke="#7C2D12" stroke-width="4" fill="none"/>
+      <path d="M666 770h52l-8 54h-36z" fill="#92400E"/>
+      <path d="M666 770h52l-3 18h-46z" fill="#C2410C"/>
+    </g>
+
+    <!-- barcode label -->
+    <g filter="url(#tinyShadow)" transform="rotate(-8 638 902)">
+      <rect x="576" y="872" width="124" height="58" rx="12" fill="#FFFFFF" stroke="#E7C9A9" stroke-width="2"/>
+      <g fill="#7C2D12">
+        <rect x="592" y="886" width="4" height="26"/>
+        <rect x="600" y="886" width="7" height="26"/>
+        <rect x="611" y="886" width="3" height="26"/>
+        <rect x="618" y="886" width="6" height="26"/>
+        <rect x="628" y="886" width="4" height="26"/>
+        <rect x="636" y="886" width="8" height="26"/>
+        <rect x="648" y="886" width="3" height="26"/>
+        <rect x="655" y="886" width="6" height="26"/>
+        <rect x="665" y="886" width="4" height="26"/>
+        <rect x="673" y="886" width="7" height="26"/>
+      </g>
+      <text x="638" y="922" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#92400E">TINDA-0042</text>
+    </g>
+
+    <!-- delivery box -->
+    <g filter="url(#tinyShadow)" transform="rotate(6 168 462)">
+      <polygon points="116,430 174,454 142,474 84,450" fill="#FDBA74"/>
+      <polygon points="84,450 142,474 142,520 84,496" fill="#C2410C"/>
+      <polygon points="142,474 174,454 174,500 142,520" fill="#EA580C"/>
+      <path d="M118 462v58" stroke="#FFF7ED" stroke-width="7" opacity="0.65"/>
+      <path d="M144 452l18 8-12 8-18-8z" fill="#FFF7ED" opacity="0.8"/>
+      <path d="M148 486l14 6-7 4-14-6z" fill="#FFF7ED" opacity="0.8"/>
+    </g>
+
+    <!-- small scattered dots -->
+    <g fill="#FFF7ED" opacity="0.55">
+      <circle cx="206" cy="362" r="5"/>
+      <circle cx="236" cy="346" r="3"/>
+      <circle cx="566" cy="322" r="4"/>
+      <circle cx="612" cy="348" r="6"/>
+      <circle cx="748" cy="606" r="5"/>
+    </g>
+
+    <!-- bottom copy -->
+    <g font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif" text-anchor="middle">
+      <text x="400" y="978" font-size="36" fill="#C2410C">Track your stock.</text>
+      <text x="400" y="1022" font-size="36" fill="#7C2D12">Grow your tindahan.</text>
+    </g>
+    <text x="400" y="1056" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#92400E" opacity="0.82">Inventory, sales and utang in one place.</text>
+    <!-- layer:base:end -->
+
+    <!-- layer:coin:start -->
+    <g filter="url(#soft)">
+      <ellipse cx="618" cy="404" rx="50" ry="18" fill="#9A3412" opacity="0.35"/>
+      <ellipse cx="618" cy="392" rx="48" ry="18" fill="#C2410C"/>
+      <ellipse cx="618" cy="386" rx="48" ry="18" fill="#FB923C"/>
+      <ellipse cx="618" cy="378" rx="48" ry="18" fill="#C2410C"/>
+      <ellipse cx="618" cy="372" rx="48" ry="18" fill="#FDBA74"/>
+      <ellipse cx="618" cy="364" rx="48" ry="18" fill="#C2410C"/>
+      <ellipse cx="618" cy="358" rx="48" ry="18" fill="#FB923C"/>
+      <ellipse cx="618" cy="358" rx="36" ry="12" fill="#FED7AA"/>
+      <text x="618" y="365" text-anchor="middle" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif" font-size="24" fill="#9A3412">₱</text>
+      <path d="M590 340c10-8 26-10 40-6" stroke="#FFF7ED" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+    </g>
+    <!-- layer:coin:end -->
+
+    <!-- layer:tag:start -->
+    <g filter="url(#soft)" transform="rotate(-18 144 350)">
+      <path d="M86 306h96l44 44-44 44H86z" fill="#C2410C"/>
+      <path d="M86 306h96l44 44-44 44H86z" fill="none" stroke="#9A3412" stroke-width="3"/>
+      <circle cx="104" cy="350" r="9" fill="#FFF7ED"/>
+      <circle cx="104" cy="350" r="4" fill="#C2410C"/>
+      <text x="156" y="362" text-anchor="middle" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif" font-size="26" fill="#FFF7ED">SALE</text>
+      <path d="M176 330l52-30" stroke="#9A3412" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="232" cy="298" r="6" fill="none" stroke="#9A3412" stroke-width="3"/>
+    </g>
+    <!-- layer:tag:end -->
+
+    <!-- layer:card:start -->
+    <g filter="url(#soft)" transform="rotate(8 514 270)">
+      <rect x="410" y="196" width="214" height="150" rx="22" fill="url(#card)" stroke="#E7C9A9" stroke-width="2"/>
+      <rect x="410" y="196" width="214" height="36" rx="18" fill="#FFF7ED"/>
+      <circle cx="432" cy="214" r="6" fill="#FB923C"/>
+      <rect x="446" y="208" width="72" height="10" rx="5" fill="#FDBA74"/>
+      <rect x="432" y="250" width="26" height="48" rx="7" fill="#FED7AA"/>
+      <rect x="466" y="236" width="26" height="62" rx="7" fill="#FB923C"/>
+      <rect x="500" y="260" width="26" height="38" rx="7" fill="#FDBA74"/>
+      <rect x="534" y="222" width="26" height="76" rx="7" fill="#C2410C"/>
+      <path d="M432 306h130" stroke="#E7C9A9" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="580" cy="304" r="24" fill="#C2410C"/>
+      <path d="M568 304l9 9 17-20" fill="none" stroke="#FFF7ED" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="432" y="320" width="58" height="8" rx="4" fill="#FDBA74" opacity="0.8"/>
+    </g>
+    <!-- layer:card:end -->
+  </g>
+</svg>
